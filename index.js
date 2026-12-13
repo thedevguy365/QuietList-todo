@@ -49,12 +49,12 @@ addtsk.addEventListener('click', function(){
 
     const trashimg = document.createElement('img');
     trashimg.classList.add('trash');
-    trashimg.src = '/trash-svgrepo-com-2.svg';
+    trashimg.src = 'https://raw.githubusercontent.com/thedevguy365/QuietList-todo/6f18556630c3cf87940a073fc7631e302bbb359f/trash-svgrepo-com-2.svg';
     trashimg.style.height = '20px';
 
     const trashimgdark = document.createElement('img');
     trashimgdark.classList.add('trashdark');
-    trashimgdark.src = '/trash-svgrepo-com.svg';
+    trashimgdark.src = 'https://raw.githubusercontent.com/thedevguy365/QuietList-todo/6f18556630c3cf87940a073fc7631e302bbb359f/trash-svgrepo-com.svg';
     trashimgdark.style.height = '20px';
 
     trashbutton.appendChild(trashimg);
