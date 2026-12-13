@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>QuietList</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="body" id="body">
+    <nav class="navbar" id="navbar">
+        <h1 class="pageLogo" id="pageLogo">
+            QuietList
+        </h1>
+        <button class="dark" id="darkmode">
+            <img src="/moon-svgrepo-com.svg" alt="" srcset="" height="30px">
+        </button>
+        <button class="light" id="lightmode">
+            <img src="/sun-svgrepo-com.svg" alt="" srcset="" height="30px">
+        </button>
+    </nav>
+
+    <div class="heroSection">
+        <h1 class="heroIntro" id="heroIntro"> 
+            Welcome to QuietList
+        </h1>
+        <p class="herodesc" id="herodesc">
+            A calm, clutter-free space for your daily tasks.
+        </p>
+    </div>
+
+    <div class="createtask-section" id="createtask-section">
+        <input type="text" placeholder="What needs your quiet focus today?" class="task-input" id="inputtask">
+        <button class="addtsk" id="addtsk">
+            Add Task
+        </button>
+    </div>
+
+    <div class="task-display" id="taskdisplay">
+        <p class="introtext" id="introtext">
+            Ready when you are.
+        </p>
+        <p class="description" id="description">
+            Type your first task above and press Enter or click Add Task
+        </p>
+    </div>
+</body>
+<script src="/index.js"></script>
+</html>

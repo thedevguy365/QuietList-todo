@@ -1,0 +1,389 @@
+@import url('https://fonts.googleapis.com/css2?family=Caveat:wght@400..700&family=Plus+Jakarta+Sans:ital,wght@0,200..800;1,200..800&display=swap');
+
+.body{
+    background-color: #FAF6F0;
+}
+
+.darkBody{
+    background-color: #1E1916;
+}
+
+.navbar{
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-around;
+    height: 100px;
+    width: 100%;
+    border-bottom: 1px solid #E5DDD2;
+}
+
+.navbardark{
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-around;
+    height: 100px;
+    width: 100%;
+    border-bottom: 1px solid #3C332D;
+}
+
+.pageLogo{
+    font-family: 'Plus Jakarta Sans';
+    color: black;
+}
+
+
+.pageLogodark{
+    font-family: 'Plus Jakarta Sans';
+    color: #F5EFE8;
+}
+
+.dark{
+    display: block;
+    background: none;
+    border: none;
+    cursor: pointer;
+}
+
+.light{
+    display: none;
+    background: none;
+    border: none;
+    cursor: pointer;
+}
+
+.heroSection{
+    display: flex;
+    flex-direction: column;
+    justify-content: space-around;
+    height: 100px;
+    align-items: flex-start;
+    margin-left: 30%;
+    margin-top: 5%;
+}
+
+
+
+.heroIntro{
+    font-family: 'Caveat';
+    font-size: 50px;
+    font-weight: 700;
+    margin-bottom: 0;
+    color: black;
+}
+
+.heroIntrodark{
+    font-family: 'Caveat';
+    font-size: 50px;
+    font-weight: 700;
+    margin-bottom: 0;
+    color: #F5EFE8;
+}
+
+.herodesc{
+    font-family: 'Plus Jakarta Sans';
+    font-size: 25px;
+    font-weight: 400;
+    margin-top: 5px;
+    color: black;
+}
+
+.herodescdark{
+    font-family: 'Plus Jakarta Sans';
+    font-size: 25px;
+    font-weight: 400;
+    margin-top: 5px;
+    color: #F5EFE8;
+}
+
+
+.createtask-section{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    height: 100px;
+    width: 810px;
+    margin-top: 5%;
+    margin-left: 30%;
+}
+
+.task-input{
+    font-family: 'Plus Jakarta Sans';
+    font-size: 28px;
+    height: 70px;
+    width: 650px;
+    border-radius: 10px;
+    border: 1px solid #E5DDD2;
+    padding-inline-start: 20px;
+    color: #231F1C;
+    outline: none;
+}
+
+.task-inputdark{
+    font-family: 'Plus Jakarta Sans';
+    font-size: 28px;
+    height: 70px;
+    width: 650px;
+    border-radius: 10px;
+    border: 1px solid #3C332D;
+    background-color: #28221E;
+    padding-inline-start: 20px;
+    color: #F5EFE8;
+    outline: none;
+}
+
+.task-input:focus{
+    border: 2px solid #C85A32;
+}
+
+.task-inputdark:focus{
+    border: 2px solid #E88B68;
+}
+
+.addtsk{
+    height: 70px;
+    width: 120px;
+    border: none;
+    border-radius: 15px;
+    font-family: 'Plus Jakarta Sans';
+    font-size: 18px;
+    font-weight: 700;
+    background-color: #C85A32;
+    color: #FAF6F0;
+    cursor: pointer;
+}
+
+.addtskdark{
+    height: 70px;
+    width: 120px;
+    border: none;
+    border-radius: 15px;
+    font-family: 'Plus Jakarta Sans';
+    font-size: 18px;
+    font-weight: 700;
+    background-color: #E88B68;
+    color: #FAF6F0;
+    cursor: pointer;
+}
+
+.task-display{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    width: 810px;
+    margin-left: 30%;
+    margin-top: 2%;
+    height: 200px;
+    border-radius: 20px;
+    background-color: #FFFFFF;
+    border: 1px solid #E5DDD2;
+}
+
+.task-displaydark{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    width: 810px;
+    margin-left: 30%;
+    margin-top: 2%;
+    height: 400px;
+    border-radius: 20px;
+    background-color: #28221E;
+    border: 1px solid #E88B68;
+}
+
+.introtext{
+    font-family: 'Caveat';
+    font-size: 40px;
+    font-weight: 700;
+    margin: 0;
+    color: black;
+}
+
+.introtextdark{
+    font-family: 'Caveat';
+    font-size: 40px;
+    font-weight: 700;
+    margin: 0;
+    color: #F5EFE8;
+}
+
+.description{
+    font-family: 'Plus Jakarta Sans';
+    font-size: 20px;
+    font-weight: 400;
+    margin-top: 10px;
+    color: #C85A32;
+}
+
+.descriptiondark{
+    font-family: 'Plus Jakarta Sans';
+    font-size: 20px;
+    font-weight: 400;
+    margin-top: 10px;
+    color: #E88B68;
+}
+
+.newtask{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    width: 800px;
+    margin-left: 30%;
+    border: 1px solid #E5DDD2;
+    height: 80px;
+    padding-inline: 10px;
+    padding-inline-end: 10px;
+    border-radius: 15px;
+    background-color: #FFFFFF;
+    margin-top: 20px;
+}
+
+.newtaskdark{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    width: 800px;
+    margin-left: 30%;
+    border: 1px solid #3C332D;
+    height: 80px;
+    padding-inline: 10px;
+    padding-inline-end: 10px;
+    border-radius: 15px;
+    background-color: #28221E;
+    margin-top: 20px;
+}
+
+.checkbox{
+  /* 1. Remove default browser styling */
+    appearance: none;
+    -webkit-appearance: none;
+  /* 2. Set custom size, border, and radius */
+  width: 30px;
+  height: 30px;
+  border: 2px solid #E5DDD2;
+  border-radius: 10px; /* Use 50% for a completely round circle */
+  background-color: #C85A32;
+  cursor: pointer;
+  display: inline-grid;
+  place-content: center;
+  margin-right: 10px;
+  transition: all 0.2s ease;
+    
+}
+
+/* 3. Style when checked */
+.checkbox:checked {
+  background-color: #C85A32;
+  border-color: #C85A32;
+}
+
+/* 4. Create the white checkmark */
+.checkbox:checked::before {
+  content: "";
+  width: 12px;
+  height: 15px;
+  background-color: #fff;
+  clip-path: polygon(14% 44%, 0 65%, 50% 100%, 100% 16%, 80% 0%, 43% 62%);
+}
+
+.checkboxdark{
+  /* 1. Remove default browser styling */
+    appearance: none;
+    -webkit-appearance: none;
+  /* 2. Set custom size, border, and radius */
+  width: 30px;
+  height: 30px;
+  border: 2px solid #3C332D;
+  border-radius: 10px; /* Use 50% for a completely round circle */
+  background-color: #E88B68;
+  cursor: pointer;
+  display: inline-grid;
+  place-content: center;
+  margin-right: 10px;
+  transition: all 0.2s ease;
+}
+
+/* 3. Style when checked */
+.checkboxdark:checked {
+  background-color: #E88B68;
+  border-color: #E88B68;
+}
+
+/* 4. Create the white checkmark */
+.checkboxdark:checked::before {
+  content: "";
+  width: 20px;
+  height: 18px;
+  background-color: #fff;
+  clip-path: polygon(14% 44%, 0 65%, 50% 100%, 100% 16%, 80% 0%, 43% 62%);
+}
+
+.tasktext{
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    width: 80%;
+    font-family: 'Plus Jakarta Sans';
+    font-size: 22px;
+}
+
+.discard{
+    background: none;
+    border: none;
+    cursor: pointer;
+}
+
+.trash{
+    display: block;
+}
+
+.trashdark{
+    display: none;
+}
+
+
+/* DYNAMIC TASK DARK MODE */
+
+.darkBody .newtask {
+    border: 1px solid #3C332D;
+    background-color: #28221E;
+}
+
+.darkBody .tasktext {
+    color: #F5EFE8;
+}
+
+.darkBody .checkbox {
+    border-color: #3C332D;
+    background-color: #E88B68;
+}
+
+.darkBody .checkbox:checked {
+    background-color: #E88B68;
+    border-color: #E88B68;
+}
+
+/* TRASH ICON THEME SWITCHING */
+
+.trash {
+    display: block;
+}
+
+.trashdark {
+    display: none;
+}
+
+.darkBody .trash {
+    display: none;
+}
+
+.darkBody .trashdark {
+    display: block;
+}
